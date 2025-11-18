@@ -1,0 +1,348 @@
+@media (max-width: 1415px) {
+  .container {
+    max-width: 1350px;
+  }
+
+  .s-4 img {
+    width: 80%;
+  }
+}
+
+@media (max-width: 1400px) {
+  .container {
+    max-width: 1320px;
+  }
+
+  .tt-card {
+    flex: 0 0 calc(100% / 2 - 20px);
+  }
+
+  .s-input {
+    max-width: 60%;
+  }
+
+  .foot {
+    text-align: start;
+    flex: 0 0 calc(100% / 3 - 30px);
+  }
+  .footer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 45px;
+  }
+}
+/* ---------------------------------------------- */
+@media (max-width: 1200px) {
+  .container {
+    max-width: 1140px;
+  }
+
+  .card {
+    flex: 0 0 calc(100% / 2 - 20px);
+    padding: 70px 10px;
+  }
+
+  .navbar-nav {
+    gap: 10px;
+  }
+
+  .title h1 {
+    font-size: 50px;
+    line-height: 60px;
+  }
+}
+
+@media (max-width: 1070px) {
+  .right {
+    display: none;
+  }
+  .h-section {
+    flex: 100%;
+    margin: 0 auto;
+    justify-content: center;
+  }
+
+  .hero {
+    position: relative;
+    z-index: 0; /* allows the pseudo-element to stay behind content */
+    color: white; /* example text color */
+  }
+
+  .hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url("assets/OBJECTS.png") no-repeat center center / contain;
+    opacity: 0.2; /* <-- controls ONLY background image opacity */
+    z-index: -1; /* keeps it behind the text */
+  }
+
+  .title h1 {
+    color: rgb(142, 141, 141);
+  }
+
+  .track-section {
+    padding: 10px 0px;
+  }
+
+  .t-title h2 {
+    font-size: 40px;
+  }
+}
+
+/* ----------------------------------------- */
+
+@media (max-width: 992px) {
+  .container {
+    max-width: 960px;
+  }
+  .premium {
+    display: flex;
+    padding: 100px 0;
+
+    flex-direction: column;
+  }
+
+  .p1 {
+    gap: 0px;
+  }
+  .p-img {
+    padding: 0px 0px;
+    background-color: transparent;
+    width: 20%;
+  }
+
+  .s-4 img {
+    width: 60%;
+  }
+}
+
+/* ----------------------------------------- */
+@media (max-width: 900px) {
+  .container {
+    max-width: 720px;
+  }
+
+  .tt-card {
+    flex: 100%;
+  }
+
+  .right {
+    display: none;
+  }
+  .card {
+    flex: 100%;
+
+    padding: 30px 10px;
+  }
+
+  .card h3 {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+  .card p {
+    color: #8a8a8a;
+    font-size: 14px;
+    line-height: 25px;
+  }
+  .img {
+    padding: 20px;
+    border-radius: 10px;
+  }
+
+  .s-input {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .s-main {
+    padding: 70px 10px;
+  }
+
+  .s-input {
+    background-color: transparent;
+  }
+
+  .s-input input {
+    padding: 16px 50px;
+  }
+
+  .s-input button {
+    margin: 0 auto;
+
+    padding: 15px 50px;
+
+    text-align: center;
+  }
+
+  .r-card {
+    flex: 0 0 calc(100% / 2 - 20px);
+  }
+
+  .review-slider button {
+    font-size: 15px;
+  }
+}
+
+/* ------------------------------------------------- */
+@media (max-width: 700px) {
+  .container {
+    max-width: 620px;
+  }
+
+  .card h3 {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 5px;
+  }
+
+  .card {
+    gap: 10px;
+  }
+  .card p {
+    color: #8a8a8a;
+    font-size: 14px;
+    line-height: 25px;
+  }
+  .img {
+    padding: 10px;
+    border-radius: 10px;
+  }
+
+  .p-title h2 {
+    font-size: 50px;
+    margin-bottom: 35px;
+  }
+
+  .track2-section {
+    padding: 0px;
+  }
+  .navbar {
+    padding: 15px 0px;
+  }
+
+  .profil {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .t-card {
+    width: 326px;
+  }
+  .s-4 img {
+    width: 50%;
+  }
+
+  .premium {
+    padding: 10px;
+  }
+}
+
+@media (max-width: 570px) {
+  .container {
+    max-width: 450px;
+  }
+
+  .t-title h2 {
+    font-size: 30px;
+  }
+  .t-title p {
+    font-size: 15px;
+  }
+
+  .p p {
+    font-size: 16px;
+  }
+
+  .s-main h5 {
+    font-size: 30px;
+    line-height: 120%;
+  }
+
+  .foot h5 {
+    font-size: 20px;
+  }
+  .s-main {
+    padding: 25px 10px;
+  }
+
+  .review-section {
+    padding: 10px 0px;
+  }
+  .r-title p {
+    font-size: 16px;
+  }
+
+  .r-title h3 {
+    font-size: 30px;
+  }
+  .pre-img {
+    display: none;
+  }
+
+  .p h5 {
+    font-size: 25px;
+  }
+  .p-title h2 {
+    font-size: 45px;
+    margin-bottom: 30px;
+  }
+
+  .footer {
+    padding: 0px;
+    gap: 0px;
+  }
+
+  .foot li {
+    margin-bottom: 15px;
+  }
+  .foot {
+    text-align: start;
+    flex: 0 0 calc(100% / 1 - 30px);
+  }
+
+  .search {
+    display: none;
+  }
+  .title h1 {
+    font-size: 39px;
+    line-height: 45px;
+  }
+
+  .card {
+    padding: 10px 10px;
+  }
+
+  .banner {
+    background-color: transparent;
+  }
+
+  .title p {
+    font-size: 18px;
+  }
+
+  .search input {
+    width: 50%;
+  }
+
+  .h-section {
+    flex: 100%;
+  }
+
+  .r-card {
+    flex: 0 0 calc(100%);
+  }
+
+  .review-slider button {
+    font-size: 12px;
+  }
+
+  .navbar {
+    padding: 40px 0px;
+  }
+}

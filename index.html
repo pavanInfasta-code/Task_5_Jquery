@@ -1,0 +1,975 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Store</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <!-- Bootstrap 5 CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="res.css">
+
+
+</head>
+
+<body>
+<!-- nav bar section -->
+<header>
+  <nav class="navbar navbar-expand-lg ">
+    <div class="container d-flex justify-content-between align-items-center">
+      
+      <!-- Logo -->
+      <a class="navbar-brand" href="#">
+        <img src="assets/logo.png" alt="Logo" style="height: 50px;">
+      </a>
+
+      <!-- Toggler (Hamburger Icon) -->
+      <button class="navbar-toggler" type="button" 
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+
+
+
+      <!-- Navbar Links -->
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Our Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact Us</a></li>
+
+          <!-- Sign In Button -->
+          <li class="nav-item ms-lg-3">
+            
+
+         <button type="button" class="btn heroo-btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+  Sign Up
+</button>
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content beautiful-modal">
+
+      <div class="modal-header border-0">
+        <h5 class="modal-title" id="exampleModalLabel">Create Your Account</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+
+        <form>
+          <div class="form-group mb-3">
+            <label class="form-label">Email address</label>
+            <input type="email" class="form-control custom-input" placeholder="Enter your email">
+          </div>
+
+          <div class="form-group mb-3">
+            <label class="form-label">Password</label>
+            <input type="password" class="form-control custom-input" placeholder="Enter password">
+          </div>
+
+          
+
+          <button type="submit" class="btn submit-btn w-100">Create Account</button>
+        </form>
+
+      </div>
+
+      <div class="modal-footer border-0">
+        <button type="button" class="btn btn-light close-btn" data-bs-dismiss="modal">Close</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </nav>
+</header>
+
+<!-- ============================================= -->
+
+
+<!-- Modal -->
+<div class="modal-overlay" id="modalOverlay"></div>
+
+<div class="modal" id="registerModal">
+  <div class="modal-content">
+    <span class="close-modal" id="closeModal">×</span>
+
+    <h2>Create Your Account</h2>
+
+    <form>
+      <label>Email Address</label>
+      <input type="email" class="input" placeholder="Enter your email">
+
+      <label>Password</label>
+      <input type="password" class="input" placeholder="Enter password">
+
+      <div class="remember">
+        <input type="checkbox" id="rememberCheck">
+        <label for="rememberCheck">Remember me</label>
+      </div>
+
+      <button class="btn-submit">Create Account</button>
+    </form>
+  </div>
+</div>
+
+
+
+<!-- Modal -->
+<div class="modal-overlay" id="modalOverlay"></div>
+
+<div class="modal" id="registerModal">
+  <div class="modal-content">
+    <span class="close-modal" id="closeModal">×</span>
+
+    <h2>Create Your Account</h2>
+
+    <form>
+      <label>Email Address</label>
+      <input type="email" class="input" placeholder="Enter your email">
+
+      <label>Password</label>
+      <input type="password" class="input" placeholder="Enter password">
+
+      <div class="remember">
+        <input type="checkbox" id="rememberCheck">
+        <label for="rememberCheck">Remember me</label>
+      </div>
+
+      <button class="btn-submit">Create Account</button>
+    </form>
+  </div>
+</div>
+
+<!-- hero section -->
+
+
+    <section class="hero-section">
+        <div class="container">
+
+            <div class="hero">
+
+
+
+
+                <div class="left h-section ">
+                    <div class="title">
+
+                        <h1>The <span class="orange">Smart</span><h1>
+
+                        <h1>  Choice For <span class="orange">Future</span> </h1>
+                    
+                        <p>Elearn is a global training provider based across the UK that specialises in accredited and bespoke training course. We crush the ....</p>
+                    </div>
+
+                    <div class="search">
+
+                        <input type="text" placeholder="Search for a loacation">
+                        <button class="heroo-btn">Continue</button>
+                    </div>
+                    
+
+
+                </div>
+
+
+                <div class="right h-section ">
+                    <img src="assets/OBJECTS.png" width="100%" alt="">
+                </div>
+            </div>
+
+
+
+        </div>
+    </section>
+    
+<!-- banner section -->
+    <section class="banner-section">
+
+      <div class="container">
+
+        
+        <div class="banner">
+
+          <div class="card">
+            <div class="img">
+              <img src="assets/banner/online-test 1.png" alt="">
+            </div>
+
+            <div class="content">
+              <h3>
+                Learn The Latest Skills
+              </h3>
+<p>Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a BC, making it over 2000 years old.</p>            </div>
+
+          </div>
+          <div class="card">
+            <div class="img">
+              <img src="assets/banner/exam 1.png" alt="">
+            </div>
+
+            <div class="content">
+              <h3>
+               Get Ready For a Career
+              </h3>
+              <p>Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a BC, making it over 2000 years old.</p>
+            </div>
+
+          </div>
+          
+          <div class="card">
+            <div class="img">
+              <img src="assets/banner/certification 1.png" alt="">
+            </div>
+
+            <div class="content">
+              <h3>
+               Earn a Certificate
+              </h3>
+<p>Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a BC, making it over 2000 years old.</p>            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+<!-- track Section -->
+
+    <section id="courses"class="track-section"> 
+      <div class="container">
+
+        <div class="t-title">
+          <h2>Our Tracks</h2>
+          <p>Visit out Track Records from our Lorm</p>
+        </div>
+      </div>
+
+
+      
+     <!-- <div class="t-card">
+  <img src="https://picsum.photos/400/250" alt="Course Image">
+
+  <div class="card-body">
+    
+    <div class="rating">
+      <p>UI/UX Design</p>
+
+
+      <div >
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star-half-stroke"></i>
+      </div>
+    </div>
+
+
+
+    <h5 class="course-title">UI/UX Design For Begineers</h5>
+    <h6 class="price">$23</h6>
+    <hr>
+
+    <div class="course-info">
+      <p><i class="fa-solid fa-clock"></i>  22hr 30min</p>
+      <p> <i class="fa-solid fa-video"></i> 23 videos</p>
+      <p><i class="fa-solid fa-download"></i> 250 Sales</p>
+    </div>
+
+    <button class="join-btn">Join Course</button>
+  </div>
+</div> -->
+
+
+<!-- From Uiverse.io by PriyanshuGupta28 --> 
+<div class="marquee">
+  <div class="marquee__inner">
+       <div class="marquee__group">
+         <div class="t-card">
+          <img src="assets/track/web.jpg" alt="">
+
+  <div class="card-body">
+    
+    <div class="rating">
+      <p>Web Development</p>
+
+
+      <div >
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star-half-stroke"></i>
+      </div>
+    </div>
+
+
+
+    <h5 class="course-title">Web development For Begineers</h5>
+    <h6 class="price">$23</h6>
+    <hr>
+
+    <div class="course-info">
+      <p><i class="fa-solid fa-clock"></i>  22hr 30min</p>
+      <p> <i class="fa-solid fa-video"></i> 23 videos</p>
+      <p><i class="fa-solid fa-download"></i> 250 Sales</p>
+    </div>
+
+    <button class="join-btn">Join Course</button>
+  </div>
+</div>
+
+     
+    </div>
+
+    <!--  -->
+    <div class="marquee__group">
+         <div class="t-card">
+          <img src="assets/track/cyber.webp" alt="">
+
+  <div class="card-body">
+    
+    <div class="rating">
+      <p>Cyber Security</p>
+
+
+      <div >
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star-half-stroke"></i>
+      </div>
+    </div>
+
+
+
+    <h5 class="course-title">Cyber Security</h5>
+    <h6 class="price">$28</h6>
+    <hr>
+
+    <div class="course-info">
+      <p><i class="fa-solid fa-clock"></i>  22hr 30min</p>
+      <p> <i class="fa-solid fa-video"></i> 23 videos</p>
+      <p><i class="fa-solid fa-download"></i> 250 Sales</p>
+    </div>
+
+    <button class="join-btn">Join Course</button>
+  </div>
+</div>
+
+     
+    </div>
+
+    <!--  -->
+    <div class="marquee__group">
+         <div class="t-card"><img src="assets/track/Group 337.png" alt="">
+
+  <div class="card-body">
+    
+    <div class="rating">
+      <p>UI/UX Design</p>
+
+
+      <div >
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star-half-stroke"></i>
+      </div>
+    </div>
+
+
+
+    <h5 class="course-title">UI/UX Design For Begineers</h5>
+    <h6 class="price">$13</h6>
+    <hr>
+
+    <div class="course-info">
+      <p><i class="fa-solid fa-clock"></i>  22hr 30min</p>
+      <p> <i class="fa-solid fa-video"></i> 20 videos</p>
+      <p><i class="fa-solid fa-download"></i> 200 Sales</p>
+    </div>
+
+    <button class="join-btn">Join Course</button>
+  </div>
+</div>
+
+     
+    </div>
+
+    <!--  -->
+    <div class="marquee__group">
+         <div class="t-card">
+          <img src="assets/track/Group 338.png" alt="">
+
+  <div class="card-body">
+    
+    <div class="rating">
+      <p>Testing</p>
+
+
+      <div >
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star-half-stroke"></i>
+      </div>
+    </div>
+
+
+
+    <h5 class="course-title">Testing Crash Course</h5>
+    <h6 class="price">$53</h6>
+    <hr>
+
+    <div class="course-info">
+      <p><i class="fa-solid fa-clock"></i>  20hr 30min</p>
+      <p> <i class="fa-solid fa-video"></i> 2 videos</p>
+      <p><i class="fa-solid fa-download"></i> 180 Sales</p>
+    </div>
+
+    <button class="join-btn">Join Course</button>
+  </div>
+</div>
+
+     
+    </div>
+    <!--  -->
+    <div class="marquee__group">
+         <div class="t-card">
+<img src="assets/track/Group 339.png" alt="">
+  <div class="card-body">
+    
+    <div class="rating">
+      <p>Communication</p>
+
+
+      <div >
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star-half-stroke"></i>
+      </div>
+    </div>
+
+
+
+    <h5 class="course-title">Corporate Communication</h5>
+    <h6 class="price">$13</h6>
+    <hr>
+
+    <div class="course-info">
+      <p><i class="fa-solid fa-clock"></i>  2hr 30min</p>
+      <p> <i class="fa-solid fa-video"></i> 2 videos</p>
+      <p><i class="fa-solid fa-download"></i> 20 Sales</p>
+    </div>
+
+    <button class="join-btn">Join Course</button>
+  </div>
+</div>
+
+     
+    </div>
+    <!--  -->
+    <div class="marquee__group">
+         <div class="t-card">
+<img src="assets/track/web.jpg" alt="">
+  <div class="card-body">
+    
+    <div class="rating">
+      <p>Web Design</p>
+
+
+      <div >
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star-half-stroke"></i>
+      </div>
+    </div>
+
+
+
+    <h5 class="course-title">UI/UX Design For Begineers</h5>
+    <h6 class="price">$23</h6>
+    <hr>
+
+    <div class="course-info">
+      <p><i class="fa-solid fa-clock"></i>  22hr 30min</p>
+      <p> <i class="fa-solid fa-video"></i> 23 videos</p>
+      <p><i class="fa-solid fa-download"></i> 250 Sales</p>
+    </div>
+
+    <button class="join-btn">Join Course</button>
+  </div>
+</div>
+
+     
+    </div>
+  </div>
+</div>
+
+
+
+
+      </div>
+
+
+      
+    </section>
+
+<!-- premium section -->
+    <section class="premium-section">
+      <div class="container">
+
+        <div class="premium">
+          <div class="pre-img s-4">
+            <img src="assets/preium/Group 380.png" alt="">
+          </div>
+          <!--  -->
+          <div class="p-content s-4">
+            <div class="p-title">
+              <h2>Premium <span >Learning</span> Experience</h2>
+            </div>
+
+
+            <div class="p1">
+              <div class="p-img">
+
+                <img src="assets/preium/hearts 1.png" alt="">
+              </div>
+
+              <div class="p">
+
+                <h5>Easily Accessible</h5>
+                <p>Learning Will fell Very Comfortable With Courslab.</p>
+              
+              
+              </div>
+            </div>
+            <!--  -->
+            <div class="p1">
+              <div class="p-img">
+
+                <img src="assets/preium/jigsaw 1.png" alt="">
+              </div>
+
+              <div class="p">
+
+                <h5>Fun learning experience</h5>
+                <p>Learning Will fell Very Comfortable With Courslab.</p>
+              
+              </div>
+            
+            </div>
+            <!--  -->
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+
+    <!-- review section -->
+
+
+    <section class="review-section">
+      <div class="container">
+
+        <div class="r-title">
+
+          <h3>What Student's Say</h3>
+          <p>This is the best for the students.</p>
+        </div>
+
+      
+        <div class="review-slider">
+
+  <button class="prev"><i class="fa-solid fa-angle-left"></i></button>
+
+  <div class="review-wrapper">
+    <div class="review-track">
+
+      <!-- 3 cards — slide group 1 -->
+        <div class="r-card">
+            
+            <p>“Teachings of the great explore of truth, 
+the master-builder of human happiness. 
+no one rejects,dislikes, or avoids pleasure 
+itself, pleasure itself”</p>
+
+                <div class="profil">
+                  <img src="assets/review/profil-1.png" alt="">
+                  <div class="profil-content">
+                    <h6>Pavan Kiran</h6>
+                    <p>Web developer</p>
+                  </div>
+                </div>
+          </div>
+     
+        <div class="r-card">
+            
+            <p>“Complete account of the system and
+expound the actual Contrary to popular
+belief, Lorem Ipsum is not simply 
+random text. It has roots”</p>
+
+                <div class="profil">
+                  <img src="assets/review/profil-2.png" alt="">
+                  <div class="profil-content">
+                    <h6>Dannette P. Cervantes</h6>
+                    <p>Web 
+                    Design
+                    </p>
+                  </div>
+                </div>
+          </div>
+     
+        <div class="r-card">
+            
+            <p>“There are many variations of passages
+ of Lorem Ipsum available, but the majority
+ have suffered alteration in some form,
+ by injected"</p>
+
+                <div class="profil">
+                  <img src="assets/review/profil-3.png" alt="">
+                  <div class="profil-content">
+                    <h6>Clara R. Altman</h6>
+                    <p>UI &UX Design</p>
+                  </div>
+                </div>
+          </div>
+     
+      <!-- 3 cards — slide group 2 -->
+       <div class="r-card">
+            
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi nemo, amet assumenda facere aliquid qui facilis, deleniti reprehenderit ipsum </p>
+
+                <div class="profil">
+                  <img src="assets/track/Group 337.png" alt="">
+                  <div class="profil-content">
+                    <h6>Pavan Kiran</h6>
+                    <p>Cyber Security</p>
+                  </div>
+                </div>
+          </div>
+     
+        <div class="r-card">
+            
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi nemo, amet assumenda facere aliquid qui facilis, deleniti reprehenderit ipsum </p>
+
+                <div class="profil">
+                  <img src="assets/track/Group 338.png" alt="">
+                  <div class="profil-content">
+                    <h6>Trump Youwinka</h6>
+                    <p>software developer</p>
+                  </div>
+                </div>
+          </div>
+     
+        <div class="r-card">
+            
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi nemo, amet assumenda facere aliquid qui facilis, deleniti reprehenderit ipsum </p>
+
+                <div class="profil">
+                  <img src="assets/track/Group 339.png" alt="">
+                  <div class="profil-content">
+                    <h6>Krishna</h6>
+                    <p>Tester</p>
+                  </div>
+                </div>
+          </div>
+      <!-- Add more groups if you want -->
+
+
+       <div class="r-card">
+            
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi nemo, amet assumenda facere aliquid qui facilis, deleniti reprehenderit ipsum </p>
+
+                <div class="profil">
+                  <img src="assets/track/Group 337.png" alt="">
+                  <div class="profil-content">
+                    <h6>Pavan Kiran</h6>
+                    <p>Cyber Security</p>
+                  </div>
+                </div>
+          </div>
+     
+        <div class="r-card">
+            
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi nemo, amet assumenda facere aliquid qui facilis, deleniti reprehenderit ipsum </p>
+
+                <div class="profil">
+                  <img src="assets/track/Group 338.png" alt="">
+                  <div class="profil-content">
+                    <h6>Trump Youwinka</h6>
+                    <p>software developer</p>
+                  </div>
+                </div>
+          </div>
+     
+        <div class="r-card">
+            
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi nemo, amet assumenda facere aliquid qui facilis, deleniti reprehenderit ipsum </p>
+
+                <div class="profil">
+                  <img src="assets/track/Group 339.png" alt="">
+                  <div class="profil-content">
+                    <h6>Krishna</h6>
+                    <p>Tester</p>
+                  </div>
+                </div>
+          </div>
+    </div>
+  </div>
+
+  <button class="next"><i class="fa-solid fa-angle-right"></i></button>
+
+</div>
+
+        
+      </div>
+    </section>
+
+
+
+    <!-- track2 -->
+
+
+    <section class="track2-section" id="services">
+      <div class="container">
+
+        <div class="track2">
+          <div class="t-title">
+            <h2>Our Tracks</h2>
+            <p>Visit out Track Records from our Lorm</p>
+          </div>
+
+          <!--cards  -->
+
+     <div class="tt-card-wrapper">
+
+  <!-- CARD 1 -->
+  <div class="tt-card">
+    <div class="video-wrapper" data-video="assets/videos/video1.mp4">
+      <img src="assets/videos/thumbnail1.webp" width="100%" class="thumbnail">
+      <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+    </div>
+
+    <h5>Matthew E. McNatt</h5>
+    <p class="sub">Professor @George Brown College</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+
+    <div class="foot">
+      <h6>Engineering physics</h6>
+      <div class="social">
+        <i class="bi bi-instagram"></i>
+        <i class="bi bi-linkedin"></i>
+      </div>
+    </div>
+  </div>
+
+  <!-- CARD 2 -->
+  <div class="tt-card">
+    <div class="video-wrapper" data-video="assets/videos/video2.mp4">
+      <img src="assets/videos/t2.png" width="100%" class="thumbnail">
+      <div class="play-btn"> <i class="fa-solid fa-play"></i></div>
+    </div>
+
+    <h5>Cynthai A. Nelson</h5>
+    <p class="sub">Professor @George Brown College</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+
+    <div class="foot">
+      <h6>Engineering physics</h6>
+      <div class="social">
+        <i class="bi bi-instagram"></i>
+        <i class="bi bi-linkedin"></i>
+      </div>
+    </div>
+  </div>
+
+  <!-- CARD 3 -->
+  <div class="tt-card">
+    <div class="video-wrapper" data-video="assets/videos/video3.mp4">
+      <img src="assets/videos/t3.png" width="100%" class="thumbnail">
+      <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+    </div>
+
+    <h5>Tracy D. Write</h5>
+    <p class="sub">Professor @George Brown College</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+
+    <div class="foot">
+      <h6>Engineering physics</h6>
+      <div class="social">
+        <i class="bi bi-instagram"></i>
+        <i class="bi bi-linkedin"></i>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- POPUP (only once) -->
+<div class="video-popup" id="videoPopup">
+  <div class="video-box">
+    <span class="close-popup" id="closePopup">&times;</span>
+    <video id="popupVideo" controls></video>
+  </div>
+</div>
+
+
+        </div>
+
+
+      </div>
+    </section>
+
+
+
+
+    <!-- email seciton -->
+
+
+
+    <section class="subscribe" id="contact">
+      <div class="container">
+
+        <div class="s-main">
+
+          <div class="s-title">
+            <h5>Subscribe to our newsletter</h5>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati </p>
+
+
+          </div>
+
+          <div class="s-input">
+            <input placeholder="Enter emial" type="email">
+            <button>Send</button>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+
+
+
+    <!-- footer -->
+
+
+    <footer class="last-section" id="about">
+      <div class="container">
+
+        <div class="footer">
+
+          <div class="f1 foot">
+
+<a class="navbar-brand" href="#">
+        <img src="assets/logo.png" alt="Logo" style="height: 50px;">
+      </a>
+
+            <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy a type specimen book.</p>
+          </div>
+
+          <div class="f2 foot">
+
+            
+            <ul>
+              <h5>Company</h5>
+              <li>About Us</li>
+              <li>How to work?</li>
+              <li>Populer Course</li>
+              <li>Service</li>
+            </ul>
+
+          </div>
+
+
+          <div class="f3 foot">
+
+            
+            <ul>
+              <h5>Courses</h5>
+              <li>Categories Us</li>
+              <li>Offline Course</li>
+              <li>Video Course</li>
+            </ul>
+
+          </div>
+
+          <div class="f4 foot">
+
+            
+            <ul>
+              <h5>Support</h5>
+              <li>FAQ</li>
+              <li>Help Center</li>
+              <li>Career</li>
+              <li>Privacy</li>
+            </ul>
+
+          </div>
+
+
+          <div class="f5 foot">
+
+            
+            <ul>
+              <h5>Contact Info</h5>
+              <li>+91 78158 7410</li>
+              <li>Wlizabet@gmaail.com</li>
+              <li>4048 Skinner Towlachowki Road  Days Creek Or 8520</li>
+            </ul>
+
+          </div>
+        </div>
+      </div>
+    </footer>
+
+
+    <section>
+      <div class="last">
+        <p>BookStore All Right Reserved, 2022</p>
+      </div>
+    </section>
+
+    
+
+    <!-- Bootstrap 5 JS (with Popper.js) -->
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<!-- <script src="main.js"> </script> -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="main.js"></script>
+
+</body>
+</html>
